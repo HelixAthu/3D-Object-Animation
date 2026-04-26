@@ -1,0 +1,118 @@
+<html>
+
+<head>
+
+<style>
+
+*{
+	margin:0;
+	padding:0;
+	border:0;
+	box-sizing:border-box;
+	transform-style:preserve-3d;
+}
+
+body{
+	background-image:radial-gradient(blue,transparent);
+	overflow:hidden;
+}
+
+#wrapper{
+	height:100vh;
+	width:100vw;
+	transform:rotateX(45deg);
+}
+
+#anim-area{
+	height:80vw;
+	width:80vw;
+	border:1vw solid transparent;
+	animation:rotate 10s linear infinite;
+}
+
+#wrapper,#anim-area{
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+
+.sides{
+	position:absolute;
+	border:1vw solid wheat;
+	height:35.2vw;
+	width:25.2vw;
+	border-radius:100vw;
+}
+
+#sd-one{
+	background-color:orange;
+	transform:rotateY(0deg);
+}
+
+#sd-two{
+	background-color:brown;
+	transform:rotateY(72deg);
+}
+
+#sd-three{
+	background-color:yellow;
+	transform:rotateY(144deg);
+}
+
+#sd-four{
+	background-color:cyan;
+	transform:rotateY(216deg);
+}
+
+#sd-five{
+	background-color:red;
+	transform:rotateY(288deg);
+}
+
+#shadow{
+	width:10vw;
+	height:2vh;
+	background-color:gray;
+	border-radius:100%;	
+	position:relative;
+	filter:blur(0.252vw);
+	left:-43.852%;
+	top:30vw;
+	animation:hover 10s linear infinite;
+	opacity:0.5;
+}
+
+@keyframes rotate{
+0%{transform:rotateY(0deg) rotateX(0deg);}
+50%{transform:rotateY(180deg) rotateX(180deg)}
+100%{transform:rotateY(360deg) rotateX(0deg);}
+}
+
+@keyframes hover{
+0%{scale:1;}
+50%{scale:0.52;}
+100%{scale:1;}
+}
+
+</style>
+
+
+</head>
+<body>
+
+<div id=wrapper>
+
+	<div id=anim-area>
+		<div class="sides" id=sd-one></div>
+		<div class="sides" id=sd-two></div>
+		<div class="sides" id=sd-three></div>
+		<div class="sides" id=sd-four></div>
+		<div class="sides" id=sd-five></div>
+	</div>
+	<div id="shadow"></div>
+
+</div>
+
+</body>
+
+</html>
